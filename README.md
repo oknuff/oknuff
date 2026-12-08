@@ -1,33 +1,44 @@
-<div align="center">
-
-# Azizul Hakim
-
-*Future engineer, still early — but showing up every day.*
-
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=flat-square&logo=Twitter&logoColor=white)](https://twitter.com/azizul4k)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat-square&logo=Facebook&logoColor=white)](https://fb.com/uniqueapi)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/spider.rishad)
-
-</div>
+<h1 align="center">Hi there, I'm [Your Name] 👋</h1>
+<p align="center">
+  <b>Science Graduate (SSC & HSC) | Aspiring Computer Science Student</b>
+</p>
 
 ---
 
-📍 Dhaka, Bangladesh 🇧🇩 — self-taught, no shortcuts.
-No big projects yet. Just discipline, curiosity, and a plan I'm actually working.
+### 🚀 About Me
+- 🎓 Completed **SSC** and **HSC** in **Science**
+- 💻 Preparing to pursue a degree in **Computer Science**
+- 🌱 Currently exploring programming fundamentals, problem-solving, and how software works
+- 🎯 Goal: Build a strong foundation in coding, algorithms, and software development
 
-**Learning now:** C · HTML · SQL
+---
 
-**Exploring next:** C++ · Python · Node.js · PostgreSQL
+### 🎓 Education
+- **Higher Secondary Certificate (HSC)** — Science  
+- **Secondary School Certificate (SSC)** — Science  
+- **Upcoming:** B.Sc. in Computer Science *(Planned)*
 
-```
-2025  [✓] C basics   [✓] HTML   [✓] SQL   [ ] First real project
-2026  [ ] Ship a web project   [ ] 50+ coding challenges   [ ] Open source
-```
+---
 
-<div align="center">
+### 🛠️ What I'm Learning & Exploring
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
-![Stats](https://github-readme-stats.vercel.app/api?username=azizul4k&show_icons=true&theme=tokyonight&hide_border=true)
+---
 
-*"Not talented — just relentless. Check back, I won't look the same."*
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+</p>
 
-</div>
+---
+
+### 📫 Connect With Me
+- 📧 Email: `your.email@example.com`
+- 💼 LinkedIn: [linkedin.com/in/your-username](https://linkedin.com/in/your-username)
