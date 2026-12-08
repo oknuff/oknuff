@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm [Your Name] 👋</h1>
+<h1 align="center">Hi there, I'm  [ Azizul Hakim ] 👋</h1>
 <p align="center">
   <b>Science Graduate (SSC & HSC) | Aspiring Computer Science Student</b>
 </p>
@@ -40,5 +40,5 @@
 ---
 
 ### 📫 Connect With Me
-- 📧 Email: `your.email@example.com`
-- 💼 LinkedIn: [linkedin.com/in/your-username](https://linkedin.com/in/your-username)
+- 📧 Email: `azizulswork@gmail.com`
+- 💼 LinkedIn: [linkedin.com/in/azizul-hakim-a23954359](https://linkedin.com/in/your-username)
