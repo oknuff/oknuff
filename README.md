@@ -41,4 +41,4 @@
 
 ### 📫 Connect With Me
 - 📧 Email: `azizulswork@gmail.com`
-- 💼 LinkedIn: [linkedin.com/in/azizul-hakim-a23954359](https://linkedin.com/in/your-username)
+- 💼 LinkedIn: https://www.linkedin.com/in/azizul-hakim-a23954359/
