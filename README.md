@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm  [ Azizul Hakim ] 👋</h1>
+<h1 align="center">Hi there, I'm  Azizul Hakim  👋</h1>
 <p align="center">
   <b>Science Graduate (SSC & HSC) | Aspiring Computer Science Student</b>
 </p>
@@ -16,7 +16,7 @@
 ### 🎓 Education
 - **Higher Secondary Certificate (HSC)** — Science  
 - **Secondary School Certificate (SSC)** — Science  
-- **Upcoming:** B.Sc. in Computer Science *(Planned)*
+- **Upcoming:** B.Sc. in Computer Science 
 
 ---
 
